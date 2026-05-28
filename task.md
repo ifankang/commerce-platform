@@ -1,5 +1,7 @@
 # Task Breakdown — SEO-First Commerce Platform MVP
 
+> Merged from issues.md + task.md
+
 # Task Breakdown Philosophy
 
 Task breakdown dirancang untuk:
